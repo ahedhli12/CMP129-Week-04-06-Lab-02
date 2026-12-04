@@ -110,7 +110,7 @@ Submission
 Students must push:
 
 SortingBenchmarks.java
-Lab-02/AI-Use-Report.md
+AI-Use-Report.md
 
 A suitable commit message is:
 
